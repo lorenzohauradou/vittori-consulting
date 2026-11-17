@@ -4,6 +4,7 @@ import React from 'react'
 import Image from "next/image";
 import Link from "next/link";
 import { Linkedin, Instagram, Facebook } from "lucide-react";
+import { sitePageLinks } from "@/lib/site-links";
 
 export default function LandingFooter() {
     const socialLinks = [
@@ -84,6 +85,19 @@ export default function LandingFooter() {
                         </div>
 
                         <div>
+                            <h4 className="text-xl font-bold text-white mb-6">Pagine</h4>
+                            <ul className="space-y-3 mb-8">
+                                {sitePageLinks.map((link) => (
+                                    <li key={link.href}>
+                                        <Link
+                                            href={link.href}
+                                            className="text-gray-300 hover:text-[#2e54a1] transition-colors duration-300 font-medium"
+                                        >
+                                            {link.name}
+                                        </Link>
+                                    </li>
+                                ))}
+                            </ul>
                             <h4 className="text-xl font-bold text-white mb-6">Seguici sui Social</h4>
                             <div className="flex gap-4">
                                 {socialLinks.map((social) => (

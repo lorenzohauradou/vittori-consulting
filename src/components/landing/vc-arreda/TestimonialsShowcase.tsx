@@ -5,6 +5,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion'
 import { ArrowLeft, ArrowRight, ArrowUpRight, Play } from 'lucide-react'
+import VcArredaFooter from './VcArredaFooter'
 
 export type Testimonial = {
     id: string
@@ -268,6 +269,8 @@ export default function TestimonialsShowcase({ testimonials, libraryId, logoSrc,
                     </Link>
                 </Panel>
             </section>
+
+            <VcArredaFooter />
         </main>
     )
 }

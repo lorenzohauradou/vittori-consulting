@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import Image from "next/image"
+import VcArredaFooter from "@/components/landing/vc-arreda/VcArredaFooter"
 
 const baseUrl = 'https://vittoriconsulting.it'
 
@@ -109,6 +110,7 @@ export default function VcArredaVsl() {
                     </div>
                 </div>
             </div>
+            <VcArredaFooter />
         </main>
     )
 }

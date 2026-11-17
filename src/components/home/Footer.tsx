@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Linkedin, Instagram, Facebook } from "lucide-react";
+import { sitePageLinks } from "@/lib/site-links";
 
 export default function Footer() {
     const [formData, setFormData] = useState({
@@ -66,11 +67,10 @@ export default function Footer() {
     }
 
     const footerLinks = [
-        { name: 'Chi Siamo', href: '#about' },
-        { name: 'Contatti', href: '#contact' },
-        { name: 'Servizi', href: '#services' },
-        { name: 'Casi Studio', href: '#testimonials' },
-        { name: 'Privacy', href: '#privacy' }
+        { name: 'Chi Siamo', href: '/#about' },
+        { name: 'Servizi', href: '/#servizi' },
+        { name: 'Casi Studio', href: '/#testimonials' },
+        ...sitePageLinks,
     ]
 
     const socialLinks = [

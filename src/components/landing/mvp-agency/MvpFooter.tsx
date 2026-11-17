@@ -3,6 +3,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { PortalLink } from './PortalLink'
+import { sitePageLinks } from '@/lib/site-links'
 
 export default function MvpFooter() {
     const scrollToSection = (href: string) => {
@@ -53,6 +54,16 @@ export default function MvpFooter() {
                                     >
                                         {link.name}
                                     </button>
+                                </li>
+                            ))}
+                            {sitePageLinks.map((link) => (
+                                <li key={link.href}>
+                                    <Link
+                                        href={link.href}
+                                        className="text-sm text-zinc-400 hover:text-white transition-colors"
+                                    >
+                                        {link.name}
+                                    </Link>
                                 </li>
                             ))}
                         </ul>
