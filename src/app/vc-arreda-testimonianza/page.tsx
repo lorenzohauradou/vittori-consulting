@@ -10,17 +10,6 @@ const VC_ARREDA_LOGO = "/images/logo/vc-arreda-logo-nobg.png"
 
 const testimonials: Testimonial[] = [
     {
-        id: "16665a5f-c27b-4dc8-a206-bf3cf4686c8f",
-        name: "Nicoletta",
-        company: "Scavolini Store Fiumicino",
-        result: "510.766€ di fatturato in 6 mesi",
-        logo: {
-            src: "https://vittoriconsulting.b-cdn.net/partners/scavolini-store-fiumicino.webp",
-            alt: "Scavolini Store Fiumicino",
-        },
-        aspect: "16/9",
-    },
-    {
         id: "06ad4b6e-53c9-4e37-b2c9-217dff0a3e60",
         name: "Mobil Turi - Perignano",
         company: "Gruppo Petrassi",
@@ -39,19 +28,6 @@ const testimonials: Testimonial[] = [
         logo: {
             src: "https://vittoriconsulting.b-cdn.net/partners/centrolegno.jpg",
             alt: "Centro Legno Arreda",
-            onWhite: true,
-        },
-        aspect: "16/9",
-        preload: true,
-    },
-    {
-        id: "02656b32-9bcf-4ce0-8969-b0f5071b1c14",
-        name: "Flavio",
-        company: "Aran Cucine",
-        result: "35.800€ di fatturato in 26 giorni",
-        logo: {
-            src: "https://vittoriconsulting.b-cdn.net/partners/aran_logo.png",
-            alt: "Aran Cucine",
             onWhite: true,
         },
         aspect: "16/9",
