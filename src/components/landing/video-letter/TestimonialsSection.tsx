@@ -21,14 +21,6 @@ export default function TestimonialsSection() {
 
     const desktopVideoOrder = [
         {
-            id: 0,
-            title: 'Aran Cucine',
-            icon: 'trending',
-            src: 'https://iframe.mediadelivery.net/embed/510109/02656b32-9bcf-4ce0-8969-b0f5071b1c14?loop=false&muted=false&preload=true&responsive=true',
-            aspectRatio: '16/9',
-            description: 'Testimonianza Flavio - Titolare 2 store'
-        },
-        {
             id: 1,
             title: 'Gelotti Gelateria',
             result: '+100 clienti che tramite video sono passati in gelateria',
@@ -75,14 +67,6 @@ export default function TestimonialsSection() {
             src: 'https://iframe.mediadelivery.net/embed/510109/cc26ce9d-560f-448e-a3ed-4f7eb1995b7e?autoplay=false&loop=true&muted=false&preload=true&responsive=true',
             aspectRatio: '9/16',
             description: 'Testimonianza di Daniele - Alberto\'s Pizza'
-        },
-        {
-            id: 2,
-            title: 'Aran Cucine',
-            icon: 'trending',
-            src: 'https://iframe.mediadelivery.net/embed/510109/02656b32-9bcf-4ce0-8969-b0f5071b1c14?loop=false&muted=false&preload=true&responsive=true',
-            aspectRatio: '16/9',
-            description: 'Testimonianza Flavio - Titolare 2 store'
         },
         {
             id: 3,
