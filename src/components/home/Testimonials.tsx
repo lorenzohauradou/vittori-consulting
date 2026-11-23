@@ -68,6 +68,16 @@ export default function Testimonials() {
         },
         {
             id: 3,
+            title: 'Luigi Valentino Berra - Neurochirurgo',
+            result: '50% di pazienti in più in 30 giorni',
+            icon: 'trending',
+            src: 'https://iframe.mediadelivery.net/embed/510109/d1a41484-02fd-47a0-92c1-bb1c50ba2fd7?loop=false&muted=false&preload=false&responsive=true',
+            isIframe: true,
+            aspectRatio: '16/9',
+            description: 'Testimonianza Luigi Valentino Berra - Neurochirurgo'
+        },
+        {
+            id: 4,
             title: 'Dott.ssa Linda Rastrelli - Podologa',
             result: '+20 visite prese in 27 giorni',
             icon: 'trending',
@@ -77,7 +87,7 @@ export default function Testimonials() {
             description: 'Testimonianza Dott.ssa Linda Rastrelli - Podologa'
         },
         {
-            id: 4,
+            id: 5,
             title: "Alberto's Pizza - Testimonianza",
             result: '3 milioni di visualizzazioni negli ultimi 30 giorni',
             icon: 'eye',
@@ -87,7 +97,7 @@ export default function Testimonials() {
             description: 'Testimonianza di Daniele - Alberto\'s Pizza'
         },
         {
-            id: 5,
+            id: 6,
             title: 'Case in Rete - Testimonianza',
             result: '828.000€ di incarichi immobiliari acquisiti in soli 6 mesi',
             icon: 'trending',
@@ -268,8 +278,8 @@ export default function Testimonials() {
                         >
                             <div className="flex items-center gap-3">
                                 <div className="relative w-16 h-16 flex items-center justify-center">
-                                    <div className="absolute inset-0 rounded-full bg-linear-to-tr from-[#2e54a1] via-[#4f75c7] to-[#2e54a1] p-[3px]">
-                                        <div className="w-full h-full rounded-full bg-white p-[2px]">
+                                    <div className="absolute inset-0 rounded-full bg-linear-to-tr from-[#2e54a1] via-[#4f75c7] to-[#2e54a1] p-0.75">
+                                        <div className="w-full h-full rounded-full bg-white p-0.75">
                                             <div className="w-full h-full rounded-full overflow-hidden">
                                                 <Image
                                                     src={currentReview.photo}
@@ -468,8 +478,8 @@ export default function Testimonials() {
                             <div key={review.name} className="space-y-4">
                                 <div className={`flex items-center gap-3 ${index > 0 ? 'mt-8' : ''}`}>
                                     <div className="relative w-16 h-16 flex items-center justify-center">
-                                        <div className="absolute inset-0 rounded-full bg-linear-to-tr from-[#2e54a1] via-[#4f75c7] to-[#2e54a1] p-[3px]">
-                                            <div className="w-full h-full rounded-full bg-white p-[2px]">
+                                        <div className="absolute inset-0 rounded-full bg-linear-to-tr from-[#2e54a1] via-[#4f75c7] to-[#2e54a1] p-0.75">
+                                            <div className="w-full h-full rounded-full bg-white p-0.5">
                                                 <div className="w-full h-full rounded-full overflow-hidden">
                                                     <Image
                                                         src={review.photo}
