@@ -71,7 +71,7 @@ export default function Testimonials() {
             title: 'Luigi Valentino Berra - Neurochirurgo',
             result: '50% di pazienti in più in 30 giorni',
             icon: 'trending',
-            src: 'https://iframe.mediadelivery.net/embed/510109/a89d164b-768a-4b20-87ec-b58881c54792?loop=false&muted=false&preload=false&responsive=true',
+            src: 'https://iframe.mediadelivery.net/embed/510109/83592dc0-b798-4e98-a9dd-a73b91f9f31e?loop=false&muted=false&preload=false&responsive=true',
             isIframe: true,
             aspectRatio: '16/9',
             description: 'Testimonianza Luigi Valentino Berra - Neurochirurgo'
