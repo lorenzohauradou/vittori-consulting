@@ -62,7 +62,7 @@ export default function VcArredaVsl() {
                     alt="VC Arreda"
                     width={1340}
                     height={385}
-                    className="h-auto w-[260px] sm:w-[340px] lg:w-[400px]"
+                    className="h-auto w-65 sm:w-85 lg:w-100"
                     priority
                 />
                 <div
@@ -90,7 +90,7 @@ export default function VcArredaVsl() {
                     </div>
 
                     <div
-                        className="relative rounded-sm p-[2px]"
+                        className="relative rounded-sm p-0.5"
                         style={{ background: BRASS_EDGE, boxShadow: "0 32px 80px rgba(45,10,14,0.45)" }}
                     >
                         <div className="rounded-[2px] p-2 sm:p-2.5" style={{ backgroundColor: "#F7F1E7" }}>
@@ -99,7 +99,7 @@ export default function VcArredaVsl() {
                                 style={{ aspectRatio: "16/9", backgroundColor: "#3C0E13" }}
                             >
                                 <iframe
-                                    src="https://iframe.mediadelivery.net/embed/510109/50aba36c-f135-49ea-b66e-ac343b6396f4?autoplay=true&loop=true&muted=true&preload=true&responsive=true"
+                                    src="https://iframe.mediadelivery.net/embed/510109/a89d164b-768a-4b20-87ec-b58881c54792?autoplay=true&loop=true&muted=true&preload=true&responsive=true"
                                     loading="lazy"
                                     className="absolute inset-0 h-full w-full border-0"
                                     allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture; fullscreen"
