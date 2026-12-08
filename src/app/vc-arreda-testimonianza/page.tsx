@@ -34,6 +34,19 @@ const testimonials: Testimonial[] = [
         preload: true,
     },
     {
+        id: "636ef621-3940-4fc4-94b9-5aca3640c98f",
+        name: "Luigi",
+        company: "ML Arredamenti",
+        result: "2 cucine vendute in 21 giorni di lavoro in un piccolo centro in molise",
+        logo: {
+            src: "https://vittoriconsulting.b-cdn.net/partners/ML-arredamenti-logo.jpg",
+            alt: "ML Arredamenti",
+            onWhite: true,
+        },
+        aspect: "16/9",
+        preload: true,
+    },
+    {
         id: "c2206d3e-6975-4c45-a13b-caeee6c6faec",
         name: "Eros Megalli",
         company: "Centro Scavolini Randazzo Sicilia",
