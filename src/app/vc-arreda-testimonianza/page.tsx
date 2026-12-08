@@ -35,7 +35,7 @@ const testimonials: Testimonial[] = [
     },
     {
         id: "636ef621-3940-4fc4-94b9-5aca3640c98f",
-        name: "Luigi",
+        name: "Luigi Morgante",
         company: "ML Arredamenti",
         result: "2 cucine vendute in 21 giorni di lavoro in un piccolo centro in molise",
         logo: {
