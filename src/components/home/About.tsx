@@ -19,7 +19,7 @@ interface TeamMember {
 function teamPhotoStyle(memberName: string): React.CSSProperties | undefined {
     if (memberName === 'Gioele') return { objectPosition: 'center 70%', transform: 'scale(1.25)' }
     if (memberName === 'Lorenzo') return { objectPosition: 'center 70%' }
-    if (memberName === 'Edoardo') return { objectPosition: 'center 35%' }
+    if (memberName === 'Edoardo') return { objectPosition: 'center 10%' }
     if (memberName === 'Patrizia') return { objectPosition: 'center 15%' }
     if (memberName === 'Francesco') return { objectPosition: 'center 70%', transform: 'scale(1.10)' }
     if (memberName === 'Cristina') return { objectPosition: 'center 70%', transform: 'scale(1.10)' }
@@ -102,7 +102,7 @@ export default function About() {
             name: 'Edoardo',
             role: 'Video Maker',
             quote: 'Trasforma le idee in video che parlano da soli',
-            photo: 'https://vittoriconsulting.b-cdn.net/team/no-bg-edo.jpeg',
+            photo: 'https://vittoriconsulting.b-cdn.net/team/edo_consulta.jpeg',
             position: 'center',
             delay: 1.2
         },
