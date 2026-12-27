@@ -115,20 +115,12 @@ export default function About() {
             delay: 1.4
         },
         {
-            name: 'Patrizia',
-            role: 'Setter',
-            quote: 'Trasformo la curiosità di oggi nel cliente di domani',
-            photo: 'https://vittoriconsulting.b-cdn.net/team/patrizia1.jpg',
-            position: 'center',
-            delay: 1.6
-        },
-        {
             name: 'Sonia',
             role: 'Setter',
             quote: 'Il mio obiettivo è semplice: rendere la tua curiosità il primo passo verso una collaborazione di valore',
             photo: 'https://vittoriconsulting.b-cdn.net/team/sonia.jpg',
             position: 'center',
-            delay: 1.8
+            delay: 1.6
         },
         {
             name: 'Francesco',
@@ -136,7 +128,7 @@ export default function About() {
             quote: 'Il Direttore d\'Orchestra del Tuo Marketing',
             photo: 'https://vittoriconsulting.b-cdn.net/team/francesco.jpg',
             position: 'bottom-right',
-            delay: 2.0
+            delay: 1.8
         },
         {
             name: 'Cristina',
@@ -144,15 +136,7 @@ export default function About() {
             quote: 'Il punto di contatto tra il tuo business e il cliente soddisfatto',
             photo: 'https://vittoriconsulting.b-cdn.net/team/cristina.jpg',
             position: 'center',
-            delay: 2.2
-        },
-        {
-            name: 'Camilla',
-            role: 'Social Media Manager',
-            quote: 'Spiego il tuo brand giocando con le emozioni',
-            photo: 'https://vittoriconsulting.b-cdn.net/team/camilla1.jpg',
-            position: 'center',
-            delay: 2.4
+            delay: 2.0
         },
         {
             name: 'Alessia',
@@ -160,7 +144,7 @@ export default function About() {
             quote: 'La mia missione è quella di aiutarti a vendere di più',
             photo: 'https://vittoriconsulting.b-cdn.net/team/alessia.jpg',
             position: 'center',
-            delay: 2.6
+            delay: 2.2
         },
         {
             name: 'Lara',
@@ -168,7 +152,15 @@ export default function About() {
             quote: 'Le strategie social che lasciano il segno. Meno rumore, più risultati.',
             photo: 'https://vittoriconsulting.b-cdn.net/team/lara.jpeg',
             position: 'center',
-            delay: 2.8
+            delay: 2.4
+        },
+        {
+            name: 'Nicole',
+            role: 'Sales',
+            quote: 'La sales che trasforma ogni obiezione in un buon motivo per dire si.',
+            photo: 'https://vittoriconsulting.b-cdn.net/team/nicole-kate-vc.webp',
+            position: 'center',
+            delay: 2.6
         },
     ]
 
