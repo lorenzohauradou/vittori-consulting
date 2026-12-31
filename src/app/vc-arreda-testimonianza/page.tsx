@@ -10,7 +10,7 @@ const VC_ARREDA_LOGO = "/images/logo/vc-arreda-logo-nobg.png"
 
 const testimonials: Testimonial[] = [
     {
-        id: "06ad4b6e-53c9-4e37-b2c9-217dff0a3e60",
+        id: "447061e8-1ec8-446d-888c-cc791c4a33f2",
         name: "Mobil Turi - Perignano",
         company: "Gruppo Petrassi",
         logo: {
