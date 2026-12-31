@@ -18,7 +18,7 @@ const testimonials: Testimonial[] = [
             alt: "Gruppo Petrassi",
             onWhite: true,
         },
-        aspect: "9/16",
+        aspect: "16/9",
     },
     {
         id: "b624847f-4ca1-4dc7-8ec1-8a9898927192",
